@@ -1,109 +1,174 @@
-# Hi there, I'm Kanishk Sharma 👋
+<div align="center">
 
-## 🎓 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fraunces&size=26&duration=3000&pause=1200&color=C9A961&center=true&vCenter=true&width=700&lines=AI+Product+Manager+%C2%B7+AI+Engineer;Eight+years+scoping+ambiguity+into+delivery.;Now+I+build+the+systems+myself." alt="Typing SVG" />
 
-Data Science Master's student at the University of North Texas with 8 years of proven IT industry experience spanning business analysis, agile methodologies, and project management. I'm passionate about leveraging data-driven insights to solve complex business problems, with a particular focus on **Financial Services** (fraud analytics and risk management) and **Technology Innovation**.
+</div>
 
-- 🔭 Currently pursuing: **MS in Data Science** at University of North Texas (Expected: May 2027)
-- 🌱 Specializing in: **Natural Language Processing (NLP)**
-- 💼 Background: Senior roles at Ernst & Young, L&T Infotech Mindtree, and PwC Australia
-- 📍 Based in: Denton, Texas
-- 📫 Reach me: sharmakanishk891@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/kanishksharma1](https://www.linkedin.com/in/kanishksharma1/)
+<br>
 
-## 🛠️ Technical Skills
+<table>
+<tr>
+<td width="72%" valign="top">
 
-### Machine Learning & Data Science
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/-Scikit%20Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+### The bridge, not the pivot.
 
-**Core Competencies:**
-- **Classical ML**: Supervised & Unsupervised Learning, Feature Engineering
-- **Deep Learning**: ANNs, CNNs for complex pattern recognition
-- **NLP**: RNNs, LSTMs, Transformers, BERT, LLMs
-- **Statistical Analysis**: Hypothesis Testing, A/B Testing, ANOVA, z-test, t-test
-- **Data Manipulation**: Pandas, NumPy
-- **Visualization**: Matplotlib, Plotly, Seaborn, Power BI
+Most people building AI products right now come from one of two directions: engineers who learned to ship, or product people who learned to prompt. I spent eight years doing the harder, slower version of the second thing first — as a business analyst and Scaled Agile product owner inside organizations where a bad requirement doesn't just mean a bad sprint, it means a broken payment rail or a stalled stock-exchange migration.
 
-### Development & Cloud
-- **Languages**: Python, SQL
-- **ML Frameworks**: TensorFlow, Keras, PyTorch
-- **NLP Tools**: NLTK, Spacy, Hugging Face
-- **Cloud Platforms**: Azure, AWS (Beginner)
-- **Tools**: JIRA, Power BI, Excel, Pega Platforms
+I ran discovery and delivery for a card-issuing platform used across the Nordic region, a data migration for one of the largest U.S. brokerages, and a systems integration for an Australian government department — learning, project after project, how to turn a stakeholder's vague, half-formed ask into something a team could actually build and measure.
 
-### Business & Agile
-- SAFe 5 (Scaled Agile Framework) Certified
-- Agile Project Management
-- Stakeholder Management
-- Business Analysis
+Now I'm doing the same work one layer down the stack. As a Data Science graduate student at the University of North Texas, I design and build the AI systems myself — the routing logic, the evaluation harness, the failure-mode analysis — rather than writing the requirements and handing them to someone else. **The scoping instinct is the same skill. I've just moved closer to the code.**
 
-## 🚀 Featured Projects
+**📫 Portfolio:** [kanishksharma.dev](https://your-portfolio-url-here) · **💼 LinkedIn:** [linkedin.com/in/kanishksharma1](https://www.linkedin.com/in/kanishksharma1/) · **📍** Denton, TX
 
-### 📈 DRW Crypto Market Prediction
-**Domain**: Time Series Analysis, Classical ML
+</td>
+<td width="28%" valign="top" align="center">
+<img src="./assets/profile-photo.jpg" width="230" style="border-radius:6px;" alt="Kanishk Sharma"/>
+<br><br>
 
-Built a high-performance ML model to predict short-term cryptocurrency price movements using minute-level market data from the DRW Kaggle competition.
+<img src="https://img.shields.io/badge/8-years%20scoping%20%26%20delivering-0d1117?style=flat-square&labelColor=3d6b52&color=0d1117" /><br>
+<img src="https://img.shields.io/badge/2-AI%20systems%20shipped%20end--to--end-0d1117?style=flat-square&labelColor=c9a961&color=0d1117" />
 
-- **Key Achievement**: Achieved 65% Pearson correlation on high-dimensional dataset (780+ masked predictors)
-- **Approach**: Strategic feature engineering and model comparison, with Random Forest emerging as optimal solution
-- **Impact**: Validated model robustness against data drift through rigorous statistical analysis
-- **Skills**: Feature Engineering, Memory Optimization, Model Validation, Production-Ready Systems
+</td>
+</tr>
+</table>
 
-### 🎓 MAP - Charting Student Math Misunderstanding *(Ongoing)*
-**Domain**: NLP (Text Classification & Natural Language Inference)
+<br>
 
-Developing an advanced NLP model to predict students' math misconceptions from open-ended responses, enabling teachers to identify and address incorrect thinking patterns.
+## 🛠 Two systems, two kinds of ambiguity
 
-- **Approach**: Multi-label classification using fine-tuned DistilBERT transformer model
-- **Pipeline**: Automated text preprocessing, exploration, and feature engineering
-- **Innovation**: Leveraging DistilBERT embeddings to capture complex contextual relationships
-- **Impact**: Handling multiple simultaneous misconceptions rather than single-label classification
-- **Skills**: Transformers, BERT, Multi-label Classification, Text Processing
+One started as a business problem from a client who could describe the pain but not the solution. The other started as a research problem with no shipped precedent. Both needed the same thing first: a scope.
 
-## 💼 Professional Experience Highlights
+<br>
 
-**Ernst & Young GDS** | Senior Consultant 2 (Sep 2024 – Aug 2025)
-- Drove cross-functional teams as Business Analyst/Product Owner for major financial services clients
-- Reduced time-to-market by 20% through data-informed process analysis
-- Improved reporting accuracy by 30% through data migration initiatives
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**L&T Infotech Mindtree** | Senior Executive (June 2021 – Sep 2024)
-- SAFe Agilist for Card Issuing & Payment Services domain for Nordic payment giant
-- Led data-driven agile transformations and stakeholder reporting
-- Championed data-centric collaborative approaches
+### 🔗 [PARTMATIQ](https://github.com/Kan40-ai/PARTMATIQ)
+**Business Problem → Agentic Platform**
 
-**PwC Australia** | Senior Associate (Sep 2019 – July 2020)
-- Business Analyst for Australian Public Sector (Department of Environment)
-- Developed data-driven defect tracking systems using JIRA
-- Analyzed critical business processes for Oracle ERP integration
+Intelligent loan participation, powered by an agentic co-pilot. Match counterparties, box loan tapes, and benchmark against peers — through natural language.
 
-## 🎓 Education & Certifications
+Solo AI engineer & product owner, commissioned by a mid-size ALM advisory firm in Texas. Delivered through weekly agile cycles with client feedback, translating "build us an AI assistant" into a working **18-type query taxonomy** across two core workflows — the actual engineering spec.
 
-- **MS in Data Science** - University of North Texas (Expected: May 2027)
-- **Advanced Certification: Data Science & Machine Learning** - IIT Guwahati (2024)
-- **Master of Business Information Systems** - Monash University, Australia (2018)
-- **MBA in General Finance & Marketing** - ICFAI Business School, India (2014)
-- **BTech in Computer Science & Engineering** - MDU University, India (2012)
-- **SAFe 5 Certified** - Scaled Agile Framework
+Four-layer routing pipeline (greeting intercept → priority rules → persona-conditioned LLM classifier → six dispatched routes) so the model only speaks when nothing upstream already knows the answer. Semantic column-mapping fallback (`all-mpnet-base-v2` + cosine similarity) handles loan tapes with non-standard headers.
 
-## 📊 GitHub Stats
+Tracked 45 defects across 4 routes against a per-route "demo ready" gate — 3 routes shipped on schedule; Document QA was correctly held back rather than demoed broken.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+`Python` `LLM Routing` `Sentence-Transformers` `Groq` `Agentic Design`
 
-## 🤝 Let's Connect!
+</td>
+<td width="50%" valign="top">
 
-I'm always interested in collaborating on data science projects, especially in:
-- 💰 Financial fraud analytics and risk management
-- 🤖 NLP and transformer-based applications
-- 📊 Time series analysis and forecasting
-- 🔍 Business intelligence and data-driven decision making
+### 🔗 [EthosAI](https://github.com/Kan40-ai/AI_Tutor_v1.1#ethosai)
+**Research Problem → Trust-Enforcing Tutor**
 
-Feel free to reach out for collaborations or just a chat about data science!
+A culturally responsive, agentic AI tutor that enforces trustworthiness structurally — not as a post-generation filter. Co-developed as a research project; findings written up as a submitted technical paper.
 
----
+Scoped "trustworthy" into **six independently measurable dimensions** (Factual Accuracy, Transparency, Pedagogical Alignment, Bias & Fairness, Safety & Ethics, Age-Appropriateness), each its own verification agent, aggregated by a severity cascade (BLOCK / WARN / LOG / PASS) rather than a vote.
 
-⭐️ From [Kanishk Sharma](https://github.com/YOUR_USERNAME)
+Hybrid dense + sparse retrieval (`all-MiniLM-L6-v2` + BM25, reciprocal rank fusion) reranked with a `bge-reranker-v2-m3` cross-encoder. Built **EduTrust-Eval**, extending RAGAS/TruLens-style metrics with education-specific trust dimensions.
+
+**Result:** 120% improvement over an ungrounded LLM baseline, 18.5% over RAG-only (p=0.0008, p=0.0117) — RAG alone barely moved trust; the enforcement layer is what mattered.
+
+`Python` `RAG` `Multi-Agent Systems` `LLM-as-Judge` `Pinecone`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🧰 The stack on both sides of the bridge
+
+<table>
+<tr>
+<td valign="top" width="25%">
+
+**AI, ML & NLP**
+- Deep Learning — ANNs, CNNs, LSTMs, Transformers
+- NLP — BERT, LLMs, RAG, semantic embeddings
+- Agentic system design & LLM routing
+- Hybrid retrieval — dense + BM25, RRF
+- Cross-encoder reranking, LLM-as-Judge
+
+</td>
+<td valign="top" width="25%">
+
+**Data & Statistics**
+- Feature engineering, EDA, normalization
+- Hypothesis testing, A/B testing, ANOVA
+- Pandas, NumPy, Plotly, Seaborn
+- scikit-learn, cosine similarity
+- Python, SQL
+
+</td>
+<td valign="top" width="25%">
+
+**Product & Delivery**
+- Requirements scoping from ambiguous briefs
+- SAFe 5 Agilist, release-train facilitation
+- Stakeholder management, weekly iterative delivery
+- Evaluation-framework design & defect gating
+- Statistical significance testing on eval results
+
+</td>
+<td valign="top" width="25%">
+
+**Infrastructure & Web**
+- MLflow, Pinecone, TimescaleDB
+- Flask, Streamlit
+- Groq API, Model Context Protocol (MCP)
+- Azure, AWS (working proficiency)
+- Power BI, JIRA, Pega
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<br>
+
+![Python](https://img.shields.io/badge/-Python-0d1117?style=for-the-badge&logo=python&logoColor=C9A961)
+![PyTorch](https://img.shields.io/badge/-PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=C9A961)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=C9A961)
+![HuggingFace](https://img.shields.io/badge/-🤗%20Hugging%20Face-0d1117?style=for-the-badge&logoColor=C9A961)
+![LangChain](https://img.shields.io/badge/-LangChain-0d1117?style=for-the-badge&logoColor=C9A961)
+![SQL](https://img.shields.io/badge/-SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=C9A961)
+![Azure](https://img.shields.io/badge/-Azure-0d1117?style=for-the-badge&logo=microsoftazure&logoColor=C9A961)
+![AWS](https://img.shields.io/badge/-AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=C9A961)
+
+</div>
+
+<br>
+
+## 📍 Eight years, four countries, one habit: ship what you can measure
+
+```text
+2026 — Present   Research Assistant, ML & Intelligent Health Systems — DVXR Lab & PRISM Lab, UNT
+2024 — 2025      Senior Consultant 2, Transformation Delivery — Ernst & Young GDS
+2021 — 2024      Senior Executive, Program & Project Management — L&T Infotech (Mindtree)
+2019 — 2020      Senior Associate, Technology Delivery — PwC Australia
+2014 — 2019      Business Development, Sales & Analytics roles — India
+```
+
+<br>
+
+<div align="center">
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kan40-ai&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=c9a961&icon_color=5c8a6f&text_color=c7c3b8" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kan40-ai&theme=dark&hide_border=true&background=0d1117&ring=c9a961&fire=c9a961&currStreakLabel=c9a961" height="165"/>
+
+<br><br>
+
+**I don't see "AI Product Manager" and "AI Engineer" as two different career tracks.**
+**I see them as two ends of the same sentence: someone has to know what to build, and someone has to know it actually works.**
+
+<br>
+
+📄 [Full case studies & write-ups →](https://your-portfolio-url-here) &nbsp;·&nbsp; 📧 sharmakanishk891@gmail.com
+
+</div>
